@@ -36,7 +36,7 @@ The final exam will consist of:
 
 ### Format and Schedule
 
-- The exam will be **online** and available for **24 hours on May 12th**.
+- The exam will be **online** and available for **24 hours on December 7th**.
 - You may take the exam at any time within that 24-hour window.
 
 #### Optional In-Person Alternative
@@ -47,9 +47,9 @@ If you prefer to take the exam **in person, written on paper**, I can accommodat
 
 The in-person exam will be offered during the officially scheduled exam time on MyUNLV:
 
-- **Date:** May 12th
-- **Time:** 6:00 PM – 8:00 PM
-- **Location:** CHB A108
+- **Date:** December 7th
+- **Time:** 1:00 PM – 3:00 PM
+- **Location:** CEB 218
 
 ---
 
@@ -69,7 +69,6 @@ Focus areas include:
 - Basic testing strategies
 - Continuous Integration (CI) concepts introduced in labs
 - Project management, including issue tracking, milestones, and team coordination
-- Use of Generative AI in software development workflows, as discussed in class
 - Reasoning, traceability, and justification in pull requests
 
 ---
